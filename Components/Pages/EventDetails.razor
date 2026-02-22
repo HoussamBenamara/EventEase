@@ -1,0 +1,29 @@
+@page "/event/{Id:int}"
+@inject EventService EventService
+@using EventEase.Models
+
+@if (eventItem == null)
+{
+    <p class="text-danger">Event not found.</p>
+}
+else
+{
+    <h3>@eventItem.Name</h3>
+    <p>Date: @eventItem.Date</p>
+    <p>Location: @eventItem.Location</p>
+
+    <NavLink class="btn btn-success" href="@($"/register/{eventItem.Id}")">
+        Register
+    </NavLink>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+
+    private Event? eventItem;
+
+    protected override void OnParametersSet()
+    {
+        eventItem = EventService.GetEventById(Id);
+    }
+}

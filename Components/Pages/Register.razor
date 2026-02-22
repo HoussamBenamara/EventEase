@@ -1,0 +1,38 @@
+@page "/register/{Id:int}"
+@using EventEase.Models
+
+<h3>Register for Event</h3>
+
+<EditForm Model="registration" OnValidSubmit="HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div class="mb-2">
+        <label>Name</label>
+        <InputText class="form-control" @bind-Value="registration.Name" />
+    </div>
+
+    <div class="mb-2">
+        <label>Email</label>
+        <InputText class="form-control" @bind-Value="registration.Email" />
+    </div>
+
+    <button class="btn btn-success">Submit</button>
+</EditForm>
+
+@if (submitted)
+{
+    <p class="text-success">Registration Successful!</p>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+
+    private Registration registration = new();
+    private bool submitted = false;
+
+    private void HandleValidSubmit()
+    {
+        submitted = true;
+    }
+}

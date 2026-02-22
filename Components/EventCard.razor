@@ -1,0 +1,16 @@
+@using EventEase.Models
+
+<div class="card p-3 m-2 shadow-sm">
+    <h4>@Event.Name</h4>
+    <p><strong>Date:</strong> @Event.Date.ToShortDateString()</p>
+    <p><strong>Location:</strong> @Event.Location</p>
+
+    <NavLink class="btn btn-primary" href="@($"/event/{Event.Id}")">
+        View Details
+    </NavLink>
+</div>
+
+@code {
+    [Parameter]
+    public Event Event { get; set; } = new();
+}

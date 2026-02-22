@@ -1,0 +1,58 @@
+C:\Users\Administrateur\EventEase\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Administrateur\EventEase\bin\Debug\net8.0\appsettings.json
+C:\Users\Administrateur\EventEase\bin\Debug\net8.0\EventEase.staticwebassets.runtime.json
+C:\Users\Administrateur\EventEase\bin\Debug\net8.0\EventEase.exe
+C:\Users\Administrateur\EventEase\bin\Debug\net8.0\EventEase.deps.json
+C:\Users\Administrateur\EventEase\bin\Debug\net8.0\EventEase.runtimeconfig.json
+C:\Users\Administrateur\EventEase\bin\Debug\net8.0\EventEase.dll
+C:\Users\Administrateur\EventEase\bin\Debug\net8.0\EventEase.pdb
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\EventEase.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\EventEase.AssemblyInfoInputs.cache
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\EventEase.AssemblyInfo.cs
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\EventEase.csproj.CoreCompileInputs.cache
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\EventEase.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\staticwebassets\msbuild.EventEase.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\staticwebassets\msbuild.build.EventEase.props
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.EventEase.props
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.EventEase.props
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\scopedcss\bundle\EventEase.styles.css
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\scopedcss\projectbundle\EventEase.bundle.scp.css
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\EventEase.dll
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\refint\EventEase.dll
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\EventEase.pdb
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\EventEase.genruntimeconfig.cache
+C:\Users\Administrateur\EventEase\obj\Debug\net8.0\ref\EventEase.dll
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\EventEase.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\EventEase.AssemblyInfoInputs.cache
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\EventEase.AssemblyInfo.cs
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\EventEase.csproj.CoreCompileInputs.cache
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\EventEase.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\EventEase.dll
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\refint\EventEase.dll
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\EventEase.pdb
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\bin\Debug\net8.0\appsettings.json
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\bin\Debug\net8.0\EventEase.staticwebassets.runtime.json
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\bin\Debug\net8.0\EventEase.exe
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\bin\Debug\net8.0\EventEase.deps.json
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\bin\Debug\net8.0\EventEase.runtimeconfig.json
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\bin\Debug\net8.0\EventEase.dll
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\bin\Debug\net8.0\EventEase.pdb
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\staticwebassets\msbuild.EventEase.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\staticwebassets\msbuild.build.EventEase.props
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.EventEase.props
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.EventEase.props
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\scopedcss\bundle\EventEase.styles.css
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\scopedcss\projectbundle\EventEase.bundle.scp.css
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\EventEase.genruntimeconfig.cache
+C:\Users\Administrateur\Desktop\courses\dot net\EventEase\obj\Debug\net8.0\ref\EventEase.dll
